@@ -34,4 +34,4 @@ derives from `Disposition`. For example when Bob is an employee of ACME Inc, he 
 
 Example of a role assignment is "Alice can manage all companies in the system".
 
-Example of a disposition assignment is 'Bob is an employee of ACME Inc" or "Susan is Company Administrator of ACME Inc".
+Example of a disposition assignment is 'Bob is an Employee of ACME Inc" or "Susan is Company Administrator of ACME Inc".
