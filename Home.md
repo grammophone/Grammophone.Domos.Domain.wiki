@@ -6,6 +6,8 @@ Domos is a modular system which can use as much functionality as needed. Three m
 * Access Control + Workflow
 * Access Control + Workflow + Accounting
 
+All levels have in common many optional features, such as virtual file system and others. For more information, see the [Domos Logic Layer](https://github.com/grammophone/Grammophone.Domos.Logic).
+
 This library contains the base classes for domain entities required for these levels of functionality.
 
 ## Security Ontology
@@ -32,4 +34,4 @@ derives from `Disposition`. For example when Bob is an employee of ACME Inc, he 
 
 Example of a role assignment is "Alice can manage all companies in the system".
 
-Example of a disposition assignemnt is 'Bob is an employee of ACME Inc" or "Suzan if Company Administrator of ACME Inc".
+Example of a disposition assignment is 'Bob is an employee of ACME Inc" or "Susan is Company Administrator of ACME Inc".
