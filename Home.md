@@ -30,7 +30,7 @@ The user of a logic session can gain access to any artifact of the aforementione
 `DispositionType` entities are much like roles, but they have two differences:
 * They are assigned to a `User`-derived entity only with respect to a `Segregation`.
 * The intermediate entity for implementing the many-to-many relationship is not implied but rather explicit and
-derives from `Disposition`. For example when Bob is an employee of ACME Inc, he owns an 'Employee' disposition in his `User.Dispositions` property which has `Disposition.Type` set to 'Employment' and `Disposition.SegregationID` pointing to ACME Inc.
+derives from `Disposition`. For example when Bob is an employee of ACME Inc, he owns an 'Employee' disposition in his `User.Dispositions` property which has `Disposition.Type` set to 'Employment' and `Disposition.SegregationID` pointing to ACME Inc. His `Employee` disposition stores all properties and relationships required for his employment in the company.
 
 Example of a role assignment is "Alice can manage all companies in the system".
 
